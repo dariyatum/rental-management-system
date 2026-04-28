@@ -59,6 +59,12 @@ return [
             'throw' => false,
             'report' => false,
         ],
+        'public/assets/images' => [
+            'driver' => 'local',
+            'root' => public_path('assets/images'),
+            'url' => env('APP_URL').'/assets/images',
+            'visibility' => 'public',
+        ],
 
     ],
 
